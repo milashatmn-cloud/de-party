@@ -1,0 +1,21 @@
+body {
+  background-color: #131313;
+  font-family: "Inter", sans-serif;
+}
+
+.santa {
+  width: 288.2px;
+  height: 417px;
+  margin: 0 auto;
+
+  /* Почему ширина 288.2px? Потому что вся картинка состоит из пяти кадров:
+
+\(1441 \ 5 = 288.2\)
+
+Мы показываем только один кадр */
+
+  background-image: url("../images/santa-sprite.png");
+  background-size: 1441px 417px;
+  background-repeat: no-repeat;
+  background-position: 0 0;
+}

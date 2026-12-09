@@ -1,0 +1,25 @@
+.santa {
+  animation: sprint 2s steps(5) infinite;
+}
+
+@keyframes sprint {
+  from {
+    background-position: 0 0;
+  }
+
+  to {
+    background-position: -1441px 0;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  @keyframes sprint {
+    from {
+      background-position: 0 0;
+    }
+
+    to {
+      background-position: -720.5px 0;
+    }
+  }
+}

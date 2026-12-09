@@ -1,0 +1,8 @@
+@media screen and (max-width: 600px) {
+  .santa {
+    width: 144.1px;
+    height: 208.5px;
+    background-size: 720.5px 208.5px;
+  }
+}
+/* На мобильном устройстве уменьшаем спрайт в два раза */
