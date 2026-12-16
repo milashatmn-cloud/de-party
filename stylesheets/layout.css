@@ -3,6 +3,142 @@ body {
   font-family: "Inter", sans-serif;
 }
 
+.hero {
+  min-height: 100vh;
+  padding: 32px 48px;
+  box-sizing: border-box;
+  color: #f7f7f4;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #b4a3ff;
+  padding-bottom: 20px;
+}
+
+.logo {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.logo span {
+  color: #a5daff;
+}
+
+.header p {
+  font-size: 24px;
+  font-weight: 400;
+  margin: 0;
+}
+
+.hero-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.left-side,
+.right-side {
+  width: 18%;
+  font-size: 20px;
+  line-height: 1.4;
+}
+
+.right-side {
+  text-align: right;
+}
+
+.left-side span,
+.right-side span {
+  color: #059128;
+}
+
+.left-side p,
+.right-side p {
+  margin-top: 12px;
+}
+
+.tree {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 2vh;
+  font-weight: 700;
+}
+
+.tree p {
+  margin: 0;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.star {
+  font-size: 80px;
+  color: #a5daff;
+}
+
+.brackets {
+  font-size: 60px;
+  color: #a5daff;
+}
+
+.line1 {
+  font-size: 42px;
+}
+
+.line2 {
+  font-size: 46px;
+}
+
+.garland1 {
+  font-size: 58px;
+  color: #059128;
+}
+
+.line3 {
+  font-size: 68px;
+  color: #b4a3ff;
+}
+
+.kaomoji {
+  font-size: 64px;
+  color: #a5daff;
+}
+
+.line4 {
+  font-size: 56px;
+  color: #b4a3ff;
+}
+
+.garland2 {
+  font-size: 60px;
+  color: #059128;
+}
+
+.trunk {
+  font-size: 68px;
+  color: #a5daff;
+}
+
+.wish {
+  text-align: center;
+  margin-top: 16px;
+}
+
+.wish h1 {
+  font-size: 40px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.wish p {
+  font-size: 20px;
+  color: #a5daff;
+  margin-top: 16px;
+}
+
 .santa {
   width: 288.2px;
   height: 417px;
