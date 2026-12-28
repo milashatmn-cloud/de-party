@@ -413,3 +413,24 @@
     margin: 4vw 0;
   }
 }
+
+/* Отступы дискошара на телефоне */
+
+@media screen and (max-width: 600px) {
+  .ball-section {
+    min-height: auto;
+    padding-top: 16px;
+    padding-bottom: 32px;
+  }
+}
+/* Адаптив Санты и бегущих строк */
+
+@media screen and (max-width: 600px) {
+  .marquees {
+    padding: 3vw 0;
+  }
+
+  .santa-content {
+    margin: 2vw 0;
+  }
+}

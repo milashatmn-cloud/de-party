@@ -1337,3 +1337,33 @@ body {
 .final-caption {
   margin: 2vw 0;
 }
+
+/* Отступы дискошара */
+
+.ball-section {
+  min-height: auto;
+  padding-top: 2vw;
+  padding-bottom: 4vw;
+  align-items: center;
+}
+/* Санта между бегущими строками */
+
+.party {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.marquees {
+  padding: 2vw 0;
+}
+
+.santa-content {
+  margin: 0;
+}
+/* Выравнивание Санты относительно снежинок */
+
+.santa {
+  transform: translateY(-8%);
+}
