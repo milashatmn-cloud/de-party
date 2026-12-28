@@ -283,3 +283,26 @@
     animation-duration: 18s;
   }
 }
+
+/* АДАПТИВ. БОКАЛ ШАМПАНСКОГО */
+
+@media screen and (max-width: 600px) {
+  .glass-section {
+    justify-content: center;
+    padding: 50px 16px;
+  }
+
+  /* Скрываем боковые подписи */
+
+  .glass-left,
+  .glass-right {
+    display: none;
+  }
+
+  /* Бокал */
+
+  .glass {
+    width: 11em;
+    font-size: 8vw;
+  }
+}

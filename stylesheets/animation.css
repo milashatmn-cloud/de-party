@@ -337,3 +337,108 @@
     animation-play-state: paused;
   }
 }
+
+/* АНИМАЦИЯ КАРАОКЕ. БОКАЛ */
+
+.glass-text b {
+  animation: glass-song 48s linear infinite both;
+}
+
+/* Верхняя строка */
+
+.glass-line1 b:nth-child(1) {
+  animation-delay: 0s;
+}
+
+.glass-line1 b:nth-child(2) {
+  animation-delay: 6s;
+}
+
+.glass-line1 b:nth-child(3) {
+  animation-delay: 12s;
+}
+
+.glass-line1 b:nth-child(4) {
+  animation-delay: 18s;
+}
+
+.glass-line1 b:nth-child(5) {
+  animation-delay: 24s;
+}
+
+.glass-line1 b:nth-child(6) {
+  animation-delay: 30s;
+}
+
+.glass-line1 b:nth-child(7) {
+  animation-delay: 36s;
+}
+
+.glass-line1 b:nth-child(8) {
+  animation-delay: 42s;
+}
+
+/* Нижняя строка */
+
+.glass-line2 b:nth-child(1) {
+  animation-delay: 3s;
+}
+
+.glass-line2 b:nth-child(2) {
+  animation-delay: 9s;
+}
+
+.glass-line2 b:nth-child(3) {
+  animation-delay: 15s;
+}
+
+.glass-line2 b:nth-child(4) {
+  animation-delay: 21s;
+}
+
+.glass-line2 b:nth-child(5) {
+  animation-delay: 27s;
+}
+
+.glass-line2 b:nth-child(6) {
+  animation-delay: 33s;
+}
+
+.glass-line2 b:nth-child(7) {
+  animation-delay: 39s;
+}
+
+.glass-line2 b:nth-child(8) {
+  animation-delay: 45s;
+}
+
+/* Постепенное проявление текста */
+
+@keyframes glass-song {
+  0% {
+    opacity: 0;
+    clip-path: inset(0 100% 0 0);
+  }
+
+  0.5% {
+    opacity: 1;
+  }
+
+  2.5%,
+  6% {
+    opacity: 1;
+    clip-path: inset(0);
+  }
+
+  7%,
+  12% {
+    opacity: 0.58;
+    clip-path: inset(0);
+  }
+
+  12.5%,
+  100% {
+    opacity: 0;
+    clip-path: inset(0);
+  }
+}
