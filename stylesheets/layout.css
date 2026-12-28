@@ -1076,3 +1076,186 @@ body {
 .glass-base {
   color: #059128;
 }
+
+/* ФИНАЛЬНЫЙ БЛОК */
+
+.final {
+  padding: 2vw 3.33vw;
+  background-color: #131313;
+
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+/* Верхние подписи */
+
+.final-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  font-size: 1.7vw;
+  color: #f7f7f4;
+}
+
+.final-header p:last-child {
+  color: #a5daff;
+}
+
+/* Контейнер с цифрами */
+
+.year {
+  display: flex;
+  justify-content: space-between;
+
+  width: 100%;
+  margin: 3vw auto 0;
+
+  font-size: 4.16vw;
+}
+
+/* Каждая цифра состоит из 5 столбцов и 7 рядов */
+
+.digit {
+  position: relative;
+
+  width: 5em;
+  height: 7em;
+}
+
+/* Квадратики */
+
+.digit::before {
+  content: "";
+  position: absolute;
+
+  top: 0;
+  left: 0;
+
+  width: 0.94em;
+  height: 0.94em;
+
+  border-radius: 0.24em;
+}
+/* ПЕРВАЯ ДВОЙКА */
+
+.digit-two::before {
+  box-shadow:
+
+    /* Первый ряд */
+    1em 0 #b4a3ff,
+    2em 0 #f7f7f4,
+    3em 0 #059128,
+    /* Второй ряд */ 0 1em #b4a3ff,
+    4em 1em #b4a3ff,
+    /* Третий ряд */ 4em 2em #f7f7f4,
+    /* Четвертый ряд */ 3em 3em #f7f7f4,
+    /* Пятый ряд */ 2em 4em #f7f7f4,
+    /* Шестой ряд */ 1em 5em #f7f7f4,
+    /* Седьмой ряд */ 0 6em #f7f7f4,
+    1em 6em #059128,
+    2em 6em #a5daff,
+    3em 6em #b4a3ff,
+    4em 6em #f7f7f4;
+}
+/* НОЛЬ */
+
+.digit-zero::before {
+  box-shadow:
+
+    /* Первый ряд */
+    1em 0 #f7f7f4,
+    2em 0 #059128,
+    3em 0 #a5daff,
+    /* Второй ряд */ 0 1em #f7f7f4,
+    4em 1em #f7f7f4,
+    /* Третий ряд */ 0 2em #059128,
+    4em 2em #059128,
+    /* Четвертый ряд */ 0 3em #a5daff,
+    4em 3em #a5daff,
+    /* Пятый ряд */ 0 4em #b4a3ff,
+    4em 4em #b4a3ff,
+    /* Шестой ряд */ 0 5em #f7f7f4,
+    4em 5em #f7f7f4,
+    /* Седьмой ряд */ 1em 6em #a5daff,
+    2em 6em #b4a3ff,
+    3em 6em #f7f7f4;
+}
+/* ВТОРАЯ ДВОЙКА */
+
+.digit-two-second::before {
+  box-shadow:
+
+    /* Первый ряд */
+    1em 0 #059128,
+    2em 0 #a5daff,
+    3em 0 #b4a3ff,
+    /* Второй ряд */ 0 1em #059128,
+    4em 1em #059128,
+    /* Третий ряд */ 4em 2em #a5daff,
+    /* Четвертый ряд */ 3em 3em #a5daff,
+    /* Пятый ряд */ 2em 4em #a5daff,
+    /* Шестой ряд */ 1em 5em #a5daff,
+    /* Седьмой ряд */ 0 6em #a5daff,
+    1em 6em #b4a3ff,
+    2em 6em #f7f7f4,
+    3em 6em #059128,
+    4em 6em #a5daff;
+}
+/* СЕМЕРКА */
+
+.digit-seven::before {
+  box-shadow:
+
+    /* Первый ряд */
+    0 0 #059128,
+    1em 0 #a5daff,
+    2em 0 #b4a3ff,
+    3em 0 #f7f7f4,
+    4em 0 #059128,
+    /* Второй ряд */ 4em 1em #a5daff,
+    /* Третий ряд */ 3em 2em #a5daff,
+    /* Четвертый ряд */ 2em 3em #a5daff,
+    /* Пятый ряд */ 2em 4em #b4a3ff,
+    /* Шестой ряд */ 1em 5em #b4a3ff,
+    /* Седьмой ряд */ 1em 6em #f7f7f4;
+}
+/* Подпись под цифрами */
+
+.final-caption {
+  margin: 4.5vw 0 3vw;
+
+  text-align: center;
+  font-size: 1.5vw;
+  color: #a5daff;
+}
+
+/* ПОДВАЛ */
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  border-top: 1px solid #b4a3ff;
+  padding-top: 1.5vw;
+
+  color: #f7f7f4;
+}
+
+/* Логотип */
+
+.footer-logo {
+  font-size: 2vw;
+  font-weight: 700;
+}
+
+.footer-logo span {
+  color: #a5daff;
+}
+
+/* Год */
+
+.footer p {
+  font-size: 1.7vw;
+}
