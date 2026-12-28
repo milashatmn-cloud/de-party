@@ -207,3 +207,58 @@
     padding: 3vw;
   }
 }
+
+/* АДАПТИВ. НОВОГОДНИЙ ШАР */
+
+@media screen and (max-width: 600px) {
+  .ball-section {
+    justify-content: center;
+    padding: 40px 16px 50px;
+  }
+
+  /* Убираем боковые подписи */
+
+  .ball-left,
+  .ball-right {
+    display: none;
+  }
+
+  /* Шар */
+
+  .ball {
+    width: 100%;
+    font-size: 5.5vw;
+    gap: 2.5vw;
+  }
+
+  .ball-top {
+    font-size: 1.3em;
+  }
+
+  .ball-string {
+    font-size: 1.1em;
+  }
+
+  .ball-stars {
+    font-size: 1em;
+  }
+
+  .ball-wave {
+    font-size: 1.05em;
+  }
+
+  .ball-garland {
+    font-size: 1em;
+  }
+
+  /* Строки караоке */
+
+  .ball-line {
+    width: 100%;
+    height: 1.4em;
+  }
+
+  .ball-text p {
+    font-size: 0.82em;
+  }
+}

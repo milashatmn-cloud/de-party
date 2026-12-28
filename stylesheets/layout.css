@@ -710,3 +710,129 @@ body {
 .gift-back {
   transform: rotateY(180deg);
 }
+
+/* ТРЕТИЙ БЛОК. КАРАOКЕ */
+
+.ball-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 3vw 3.33vw 5vw;
+
+  background-color: #131313;
+  color: #f7f7f4;
+}
+
+/* Боковые подписи */
+
+.ball-left,
+.ball-right {
+  width: 18%;
+  font-size: 1.4vw;
+  line-height: 1.4;
+}
+
+.ball-right {
+  text-align: right;
+}
+
+.ball-left span,
+.ball-right span {
+  color: #059128;
+}
+
+.ball-left p,
+.ball-right p {
+  margin-top: 0.8vw;
+}
+
+/* Новогодний шар */
+
+.ball {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  width: 60%;
+  gap: 1vw;
+
+  font-size: 3.2vw;
+  font-weight: 700;
+  text-align: center;
+}
+
+.ball p {
+  margin: 0;
+  white-space: nowrap;
+  line-height: 1.1;
+}
+
+/* Верхушка шара */
+
+.ball-top {
+  font-size: 1.15em;
+  color: #a5daff;
+}
+
+/* Нить */
+
+.ball-string {
+  font-size: 1em;
+  color: #b4a3ff;
+}
+
+/* Звездочки */
+
+.ball-stars {
+  font-size: 0.9em;
+  color: #b4a3ff;
+}
+
+/* Волны */
+
+.ball-wave {
+  font-size: 1em;
+  color: #a5daff;
+}
+
+/* Гирлянда */
+
+.ball-garland {
+  font-size: 0.95em;
+  color: #059128;
+}
+
+/* Строки песни */
+
+.ball-line {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+
+  width: 15em;
+  height: 1.2em;
+
+  color: #f7f7f4;
+  white-space: nowrap;
+}
+
+.ball-text {
+  display: grid;
+  align-items: center;
+  justify-items: center;
+  min-width: 0;
+}
+
+.ball-text p {
+  grid-area: 1 / 1;
+  font-size: 0.85em;
+  opacity: 0;
+}
+
+/* Начальное состояние */
+
+.ball-text p:first-child {
+  opacity: 1;
+}
