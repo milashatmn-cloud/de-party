@@ -166,7 +166,8 @@ body {
   aspect-ratio: 256 / 335;
   flex-shrink: 0;
   margin: 0;
-  background-image: url("../images/santa-sprite.png");
+
+  background-image: url("../images/santa-sprite.svg");
   background-size: 500% 100%;
   background-repeat: no-repeat;
   background-position: 0 0;
@@ -844,7 +845,7 @@ body {
   gap: 1.5vw;
 
   width: 100%;
-  padding: 6vw 0;
+  padding: 6vw 0 1vw;
 
   overflow: hidden;
   background-color: #131313;

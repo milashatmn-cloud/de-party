@@ -1,8 +1,9 @@
 @media screen and (max-width: 600px) {
   .santa {
-    width: 144.1px;
-    height: 208.5px;
-    background-size: 720.5px 208.5px;
+    width: 45vw;
+    height: auto;
+    aspect-ratio: 256 / 335;
+    background-size: 500% 100%;
   }
 }
 /* На мобильном устройстве уменьшаем спрайт в два раза */
@@ -242,7 +243,7 @@
 @media screen and (max-width: 600px) {
   .marquees {
     gap: 2.5vw;
-    padding: 12vw 0;
+    padding: 12vw 0 2vw;
   }
 
   .marquee {
