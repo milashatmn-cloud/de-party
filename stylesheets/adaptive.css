@@ -306,15 +306,46 @@
     font-size: 8vw;
   }
 }
-/* Цифры в два ряда */
+/* АДАПТИВ. ФИНАЛЬНЫЙ БЛОК */
 
-.year {
-  display: grid;
-  grid-template-columns: repeat(2, 5em);
-  justify-content: space-between;
+@media screen and (max-width: 600px) {
+  .final {
+    padding: 40px 16px 24px;
+  }
 
-  row-gap: 5vw;
+  .final-header {
+    font-size: 3.2vw;
+  }
 
-  font-size: 8.7vw;
-  margin: 9vw auto 0;
+  /* Цифры в два ряда */
+
+  .year {
+    display: grid;
+    grid-template-columns: repeat(2, 5em);
+    justify-content: space-between;
+
+    row-gap: 5vw;
+
+    font-size: 8.7vw;
+    margin: 9vw auto 0;
+  }
+
+  .final-caption {
+    font-size: 3.2vw;
+    margin: 9vw 0 7vw;
+  }
+
+  /* Подвал */
+
+  .footer {
+    padding-top: 4vw;
+  }
+
+  .footer-logo {
+    font-size: 4.5vw;
+  }
+
+  .footer p {
+    font-size: 3vw;
+  }
 }
