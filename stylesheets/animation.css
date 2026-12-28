@@ -296,7 +296,7 @@
 
 /* АНИМАЦИЯ БЕГУЩИХ СТРОК */
 
-@keyframes running {
+@keyframes marqueeMove {
   from {
     transform: translateX(0);
   }
@@ -309,25 +309,25 @@
 /* Сиреневая */
 
 .marquee1 .marquee-track {
-  animation: running 9s linear infinite;
+  animation: marqueeMove 9s linear infinite;
 }
 
 /* Белая */
 
 .marquee2 .marquee-track {
-  animation: running 12s linear infinite reverse;
+  animation: marqueeMove 12s linear infinite reverse;
 }
 
 /* Зеленая */
 
 .marquee3 .marquee-track {
-  animation: running 11s linear infinite;
+  animation: marqueeMove 11s linear infinite;
 }
 
 /* Голубая */
 
 .marquee4 .marquee-track {
-  animation: running 15s linear infinite reverse;
+  animation: marqueeMove 15s linear infinite reverse;
 }
 
 /* Остановка при наведении */
