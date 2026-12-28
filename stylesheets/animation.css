@@ -167,3 +167,43 @@
     clip-path: inset(0);
   }
 }
+
+/* Анимация подарков */
+
+/* Анимация подарков */
+
+.gift-inner {
+  transition: transform 1s cubic-bezier(0.45, 0, 0.55, 1);
+}
+
+/* Плавное исчезновение бантиков */
+
+.gift-front::before {
+  transition: opacity 0.2s ease 0.5s;
+}
+
+/* Десктоп */
+
+@media (hover: hover) {
+  .gift:hover .gift-inner {
+    transform: rotateY(180deg);
+  }
+
+  .gift:hover .gift-front::before {
+    opacity: 0;
+    transition-delay: 0s;
+  }
+}
+
+/* Мобильные устройства */
+
+@media (hover: none) {
+  .gift input:checked + .gift-inner {
+    transform: rotateY(180deg);
+  }
+
+  .gift input:checked + .gift-inner .gift-front::before {
+    opacity: 0;
+    transition-delay: 0s;
+  }
+}
