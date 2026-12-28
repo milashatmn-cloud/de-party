@@ -1259,3 +1259,81 @@ body {
 .footer p {
   font-size: 1.7vw;
 }
+
+/* ОБЩАЯ КОМПОЗИЦИЯ СЕКЦИЙ */
+
+.hero,
+.gifts,
+.ball-section,
+.party,
+.glass-section,
+.final {
+  min-height: 100vh;
+  box-sizing: border-box;
+  padding-top: 2vw;
+  padding-bottom: 2vw;
+}
+
+/* Ёлка */
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.tree.karaoke {
+  margin-top: 0;
+}
+
+/* Подарки */
+
+.gifts {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Дискошар */
+
+.ball-section {
+  align-items: center;
+}
+
+/* Бегущие строки и Санта */
+
+.party {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.marquees {
+  padding: 2vw 0;
+}
+
+.santa {
+  width: 28vw;
+}
+
+/* Бокал */
+
+.glass-section {
+  align-items: center;
+}
+
+/* Финальный экран */
+
+.final {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.year {
+  margin-top: 2vw;
+}
+
+.final-caption {
+  margin: 2vw 0;
+}

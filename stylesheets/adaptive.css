@@ -349,3 +349,67 @@
     font-size: 3vw;
   }
 }
+
+/* АДАПТИВ. ОБЩАЯ КОМПОЗИЦИЯ */
+
+@media screen and (max-width: 600px) {
+  .hero,
+  .gifts,
+  .ball-section,
+  .party,
+  .glass-section,
+  .final {
+    min-height: 100svh;
+    box-sizing: border-box;
+    padding-top: 24px;
+    padding-bottom: 24px;
+  }
+
+  /* Ёлка */
+
+  .tree.karaoke {
+    gap: 2vw;
+  }
+
+  /* Подарки */
+
+  .gifts-grid {
+    grid-template-rows: repeat(4, 35vw);
+  }
+
+  /* Дискошар */
+
+  .ball {
+    font-size: 8.5vw;
+    gap: 4vw;
+  }
+
+  /* Бегущие строки */
+
+  .marquees {
+    padding: 4vw 0;
+  }
+
+  /* Санта */
+
+  .santa {
+    width: 60vw;
+  }
+
+  /* Бокал */
+
+  .glass {
+    font-size: 8vw;
+    row-gap: 2vw;
+  }
+
+  /* Финал */
+
+  .year {
+    margin-top: 4vw;
+  }
+
+  .final-caption {
+    margin: 4vw 0;
+  }
+}
