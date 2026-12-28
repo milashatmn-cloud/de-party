@@ -236,3 +236,49 @@
     font-size: 0.9em;
   }
 }
+
+/* АДАПТИВ. БЕГУЩИЕ СТРОКИ */
+
+@media screen and (max-width: 600px) {
+  .marquees {
+    gap: 2.5vw;
+    padding: 12vw 0;
+  }
+
+  .marquee {
+    width: 120%;
+    margin-left: -10%;
+    height: 10vw;
+  }
+
+  .marquee-track p {
+    font-size: 4.8vw;
+    padding-right: 4vw;
+  }
+
+  .marquee1,
+  .marquee3 {
+    transform: rotate(-3deg);
+  }
+
+  .marquee2,
+  .marquee4 {
+    transform: rotate(3deg);
+  }
+
+  .marquee1 .marquee-track {
+    animation-duration: 12s;
+  }
+
+  .marquee2 .marquee-track {
+    animation-duration: 15s;
+  }
+
+  .marquee3 .marquee-track {
+    animation-duration: 14s;
+  }
+
+  .marquee4 .marquee-track {
+    animation-duration: 18s;
+  }
+}

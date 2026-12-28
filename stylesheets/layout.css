@@ -150,7 +150,7 @@ body {
   justify-content: center;
   align-items: center;
   gap: 5vw;
-  margin-top: -6vw;
+  margin-top: 0;
 }
 
 .santa-content p {
@@ -724,7 +724,7 @@ body {
   justify-content: space-between;
   align-items: center;
 
-  padding: 3vw 3.33vw 5vw;
+  padding: 3vw 3.33vw 7vw;
 
   background-color: #131313;
   color: #f7f7f4;
@@ -834,4 +834,87 @@ body {
   grid-area: 1 / 1;
   font-size: 0.9em;
   opacity: 0;
+}
+
+/* БЕГУЩИЕ СТРОКИ */
+
+.marquees {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5vw;
+
+  width: 100%;
+  padding: 6vw 0;
+
+  overflow: hidden;
+  background-color: #131313;
+}
+
+/* Общие свойства лент */
+
+.marquee {
+  display: flex;
+  align-items: center;
+
+  width: 110%;
+  height: 4.5vw;
+  margin-left: -5%;
+
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+/* Движущийся текст */
+
+.marquee-track {
+  display: flex;
+  flex-shrink: 0;
+  width: max-content;
+}
+
+.marquee-track p {
+  flex-shrink: 0;
+
+  margin: 0;
+  padding-right: 1.5vw;
+
+  font-size: 2.2vw;
+  font-weight: 700;
+  line-height: 1;
+}
+
+/* Сиреневая */
+
+.marquee1 {
+  background-color: #b4a3ff;
+  color: #131313;
+  transform: rotate(-2deg);
+  z-index: 2;
+}
+
+/* Белая */
+
+.marquee2 {
+  background-color: #f7f7f4;
+  color: #131313;
+  transform: rotate(2deg);
+  z-index: 1;
+}
+
+/* Зеленая */
+
+.marquee3 {
+  background-color: #059128;
+  color: #ffffff;
+  transform: rotate(-2deg);
+  z-index: 2;
+}
+
+/* Голубая */
+
+.marquee4 {
+  background-color: #a5daff;
+  color: #131313;
+  transform: rotate(2deg);
+  z-index: 1;
 }
