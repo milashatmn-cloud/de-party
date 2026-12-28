@@ -6,3 +6,72 @@
   }
 }
 /* На мобильном устройстве уменьшаем спрайт в два раза */
+/* Первый блок — караоке */
+
+@media screen and (max-width: 600px) {
+  .hero {
+    min-height: 100svh;
+    padding: 20px 16px;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+  }
+
+  /* Шапка */
+
+  .header {
+    padding-bottom: 12px;
+  }
+
+  .logo {
+    font-size: 4.5vw;
+  }
+
+  .header p {
+    font-size: 3vw;
+  }
+
+  /* Скрываем боковые подписи */
+
+  .left-side,
+  .right-side {
+    display: none;
+  }
+
+  /* Центрируем ёлку */
+
+  .hero-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: auto;
+  }
+
+  .tree.karaoke {
+    width: 100%;
+    font-size: 1.9vw;
+    margin-top: 0;
+  }
+
+  .tree p {
+    line-height: 1.15;
+  }
+
+  /* Пожелание под ёлкой */
+
+  .wish {
+    margin-top: 24px;
+    margin-bottom: auto;
+    text-align: center;
+  }
+
+  .wish h1 {
+    font-size: 5vw;
+    line-height: 1.2;
+  }
+
+  .wish p {
+    font-size: 3.2vw;
+    margin-top: 12px;
+  }
+}

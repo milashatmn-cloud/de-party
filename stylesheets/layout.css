@@ -139,19 +139,226 @@ body {
   margin-top: 16px;
 }
 
+.santa-section {
+  position: relative;
+  background-color: #131313;
+  overflow: hidden;
+}
+
+.santa-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5vw;
+  margin-top: -6vw;
+}
+
+.santa-content p {
+  margin: 0;
+  color: #a5daff;
+  font-size: 4.5vw;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
 .santa {
-  width: 288.2px;
-  height: 417px;
-  margin: 0 auto;
-
-  /* Почему ширина 288.2px? Потому что вся картинка состоит из пяти кадров:
-
-\(1441 \ 5 = 288.2\)
-
-Мы показываем только один кадр */
-
+  width: 38vw;
+  aspect-ratio: 256 / 335;
+  flex-shrink: 0;
+  margin: 0;
   background-image: url("../images/santa-sprite.png");
-  background-size: 1441px 417px;
+  background-size: 500% 100%;
   background-repeat: no-repeat;
   background-position: 0 0;
+}
+
+.snow {
+  position: relative;
+  height: 20vw;
+  margin: 0 3.33vw;
+  overflow: hidden;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.snow span {
+  position: absolute;
+  top: -100px;
+  font-weight: 700;
+  color: #a5daff;
+}
+
+.snow span:nth-child(1) {
+  left: 3%;
+  font-size: 80px;
+  color: #b4a3ff;
+}
+
+.snow span:nth-child(2) {
+  left: 8%;
+  font-size: 48px;
+}
+
+.snow span:nth-child(3) {
+  left: 15%;
+  font-size: 64px;
+}
+
+.snow span:nth-child(4) {
+  left: 25%;
+  font-size: 90px;
+  color: #f7f7f4;
+}
+
+.snow span:nth-child(5) {
+  left: 22%;
+  font-size: 40px;
+  color: #059128;
+}
+
+.snow span:nth-child(6) {
+  left: 35%;
+  font-size: 68px;
+  color: #b4a3ff;
+}
+
+.snow span:nth-child(7) {
+  left: 39%;
+  font-size: 54px;
+  color: #059128;
+}
+
+.snow span:nth-child(8) {
+  left: 47%;
+  font-size: 44px;
+  color: #f7f7f4;
+}
+
+.snow span:nth-child(9) {
+  left: 50%;
+  font-size: 80px;
+}
+
+.snow span:nth-child(10) {
+  left: 61%;
+  font-size: 48px;
+}
+
+.snow span:nth-child(11) {
+  left: 63%;
+  font-size: 86px;
+  color: #b4a3ff;
+}
+
+.snow span:nth-child(12) {
+  left: 74%;
+  font-size: 90px;
+}
+
+.snow span:nth-child(13) {
+  left: 80%;
+  font-size: 48px;
+  color: #b4a3ff;
+}
+
+.snow span:nth-child(14) {
+  left: 90%;
+  font-size: 68px;
+  color: #059128;
+}
+
+/* Караоке */
+
+.tree.karaoke {
+  font-size: min(1vw, 1.38vh, 16px);
+  width: 48em;
+}
+
+.karaoke .star {
+  font-size: 5.55em;
+}
+
+.karaoke .brackets {
+  font-size: 4.2em;
+}
+
+.karaoke .line1 {
+  font-size: 2.85em;
+  width: 6.5em;
+}
+
+.karaoke .line2 {
+  font-size: 3.15em;
+  width: 9em;
+}
+
+.karaoke .garland1 {
+  font-size: 4em;
+}
+
+.karaoke .line3 {
+  font-size: 4.65em;
+  width: 5.6em;
+}
+
+.karaoke .kaomoji {
+  font-size: 4.4em;
+}
+
+.karaoke .line4 {
+  font-size: 3.8em;
+  width: 11.8em;
+}
+
+.karaoke .garland2 {
+  font-size: 4.15em;
+}
+
+.karaoke .trunk {
+  font-size: 4.6em;
+}
+
+/* Фиксируем ширину строк */
+
+.karaoke .lyric {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  height: 1.2em;
+}
+
+.karaoke .lyric span {
+  display: grid;
+  min-width: 0;
+  place-items: center;
+}
+
+/* Накладываем варианты текста друг на друга */
+
+.karaoke .lyric b {
+  grid-area: 1 / 1;
+  font-weight: 700;
+  opacity: 0;
+}
+
+.karaoke .lyric b:first-child {
+  opacity: 1;
+}
+
+/* Уменьшаем длинные слова */
+
+.karaoke .line1 b:nth-child(3) {
+  font-size: 0.67em;
+}
+
+.karaoke .line1 b:nth-child(4) {
+  font-size: 0.78em;
+}
+
+.karaoke .line3 b:nth-child(2) {
+  font-size: 0.8em;
+}
+
+.karaoke .line3 b:nth-child(3) {
+  font-size: 0.55em;
 }

@@ -8,18 +8,162 @@
   }
 
   to {
-    background-position: -1441px 0;
+    background-position: 125% 0;
   }
 }
 
-@media screen and (max-width: 600px) {
-  @keyframes sprint {
-    from {
-      background-position: 0 0;
-    }
+.snow span {
+  animation: snowfall 5s linear infinite;
+}
 
-    to {
-      background-position: -720.5px 0;
-    }
+@keyframes snowfall {
+  0% {
+    top: -100px;
+    opacity: 0;
+    transform: rotate(0deg);
+  }
+
+  30% {
+    opacity: 1;
+  }
+
+  70% {
+    opacity: 0.5;
+  }
+
+  100% {
+    top: 100%;
+    opacity: 0;
+    transform: rotate(180deg);
+  }
+}
+
+/* Чтобы снежинки падали в разное время */
+.snow span:nth-child(1) {
+  animation-delay: -1s;
+}
+
+.snow span:nth-child(2) {
+  animation-delay: -3s;
+}
+
+.snow span:nth-child(3) {
+  animation-delay: -2s;
+}
+
+.snow span:nth-child(4) {
+  animation-delay: -1.5s;
+}
+
+.snow span:nth-child(5) {
+  animation-delay: -4s;
+}
+
+.snow span:nth-child(6) {
+  animation-delay: -2.5s;
+}
+
+.snow span:nth-child(7) {
+  animation-delay: -1.8s;
+}
+
+.snow span:nth-child(8) {
+  animation-delay: -3.5s;
+}
+
+.snow span:nth-child(9) {
+  animation-delay: -0.8s;
+}
+
+.snow span:nth-child(10) {
+  animation-delay: -2.8s;
+}
+
+.snow span:nth-child(11) {
+  animation-delay: -1.2s;
+}
+
+.snow span:nth-child(12) {
+  animation-delay: -1.6s;
+}
+
+.snow span:nth-child(13) {
+  animation-delay: -3.8s;
+}
+
+.snow span:nth-child(14) {
+  animation-delay: -2.2s;
+}
+
+/* Анимация караоке */
+
+.karaoke .lyric b {
+  animation: sing 24s linear infinite both;
+}
+
+/* Верхние строки */
+
+.karaoke .lyric b:nth-child(2) {
+  animation-delay: 6s;
+}
+
+.karaoke .lyric b:nth-child(3) {
+  animation-delay: 12s;
+}
+
+.karaoke .lyric b:nth-child(4) {
+  animation-delay: 18s;
+}
+
+/* Нижние строки */
+
+.karaoke .line3 b:nth-child(1),
+.karaoke .line4 b:nth-child(1) {
+  animation-delay: 3s;
+}
+
+.karaoke .line3 b:nth-child(2),
+.karaoke .line4 b:nth-child(2) {
+  animation-delay: 9s;
+}
+
+.karaoke .line3 b:nth-child(3),
+.karaoke .line4 b:nth-child(3) {
+  animation-delay: 15s;
+}
+
+.karaoke .line3 b:nth-child(4),
+.karaoke .line4 b:nth-child(4) {
+  animation-delay: 21s;
+}
+
+/* Появление и исчезновение текста */
+
+@keyframes sing {
+  0% {
+    opacity: 0;
+    clip-path: inset(0 100% 0 0);
+  }
+
+  1% {
+    opacity: 1;
+  }
+
+  5%,
+  12% {
+    opacity: 1;
+    clip-path: inset(0);
+  }
+
+  14%,
+  24% {
+    opacity: 0.58;
+    clip-path: inset(0);
+  }
+
+  25%,
+  100% {
+    opacity: 0;
+    clip-path: inset(0);
   }
 }
