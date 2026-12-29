@@ -468,12 +468,6 @@ body {
   grid-row: 3 / 4;
 }
 
-/* Упаковка подарков */
-
-.gift {
-  position: relative;
-}
-
 .gift-front {
   position: relative;
   width: 100%;
@@ -712,10 +706,6 @@ body {
 
 .gift-front {
   transform: rotateY(0deg);
-}
-
-.gift-back {
-  transform: rotateY(180deg);
 }
 
 /* ТРЕТИЙ БЛОК. КАРАОКЕ */
@@ -1294,32 +1284,8 @@ body {
   justify-content: center;
 }
 
-/* Дискошар */
-
-.ball-section {
-  align-items: center;
-}
-
-/* Бегущие строки и Санта */
-
-.party {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-}
-
-.marquees {
-  padding: 2vw 0;
-}
-
 .santa {
   width: 28vw;
-}
-
-/* Бокал */
-
-.glass-section {
-  align-items: center;
 }
 
 /* Финальный экран */
